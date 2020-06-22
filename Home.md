@@ -13,3 +13,5 @@ Welcome to the Covid Game Wiki
 [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject)
 
 [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up)
+
+[Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22)
