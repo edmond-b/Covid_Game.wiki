@@ -1,4 +1,10 @@
 Put MVP here
 
 MVP
-Playable game with character that can move side to side and jump over block. Block ends the game.
+
+Have one player - player is able to move left and right 
+On a single level road 
+Who jumps over a static obstacle with space
+
+
+ 
