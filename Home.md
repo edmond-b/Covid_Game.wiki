@@ -1,5 +1,7 @@
 Welcome to the Covid_Game wiki!
 
+[Google Doc](https://docs.google.com/document/d/1gKh_9mAUDUVjG0DWMpdhSqOHnmSzjk8l5EvlEN3ySDc/edit)
+
 [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP)
 
 [User Stories](https://github.com/edmond-b/Covid_Game/wiki/User-Stories)
