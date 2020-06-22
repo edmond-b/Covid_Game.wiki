@@ -2,4 +2,11 @@ Domain Model here
 
 |Class|Methods|Relations|
 |-|-|-|
-|Character|moveRight|
+|Character|moveRight||
+||moveLeft||
+||jump||
+||lose||
+
+|Class|Methods|Relations|
+|-|-|-|
+|Obstacles|||
