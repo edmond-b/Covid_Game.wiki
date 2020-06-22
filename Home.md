@@ -1,10 +1,17 @@
 Welcome to the Covid Game Wiki
 
-[Google Doc](https://docs.google.com/document/d/1gKh_9mAUDUVjG0DWMpdhSqOHnmSzjk8l5EvlEN3ySDc/edit),
-[MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP),
-[User Stories](https://github.com/edmond-b/Covid_Game/wiki/User-Stories),
-[Retros](https://github.com/edmond-b/Covid_Game/wiki/Retro-Home),
-[Example Page](https://github.com/edmond-b/Covid_Game/wiki/Page-1),
-[Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject),
-[Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up),
+[Google Doc](https://docs.google.com/document/d/1gKh_9mAUDUVjG0DWMpdhSqOHnmSzjk8l5EvlEN3ySDc/edit)
+
+[MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP)
+
+[User Stories](https://github.com/edmond-b/Covid_Game/wiki/User-Stories)
+
+[Retros](https://github.com/edmond-b/Covid_Game/wiki/Retro-Home)
+
+[Example Page](https://github.com/edmond-b/Covid_Game/wiki/Page-1)
+
+[Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject)
+
+[Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up)
+
 [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22)
