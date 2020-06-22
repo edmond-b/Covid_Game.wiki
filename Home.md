@@ -15,3 +15,5 @@ Welcome to the Covid Game Wiki
 [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up)
 
 [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22)
+
+[Resources](https://github.com/edmond-b/Covid_Game/wiki/Resources)
