@@ -45,3 +45,8 @@ As a player
 So I can win 
 I would like there to be a win condition(get the milk to old lady)
 ```
+```
+As a player
+So I know I've lost all points
+I should be placed in quarantine when I'm out of points
+```
