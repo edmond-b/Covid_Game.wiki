@@ -12,4 +12,4 @@ Welcome to the Covid_Game wiki!
 
 [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject)
 
-[Mock Up](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up)
+[Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up)
