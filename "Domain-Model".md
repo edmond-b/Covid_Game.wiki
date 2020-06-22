@@ -9,4 +9,4 @@ Domain Model here
 
 |Class|Methods|Relations|
 |-|-|-|
-|Obstacles|||
+|Obstacles|collide||
