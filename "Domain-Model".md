@@ -1,18 +1,18 @@
 Domain Model here
 
-|Class|Methods|Relations|
-|-|-|-|
-|Character|moveRight||
-||moveLeft||
-||jump||
-||update||
-||draw||
+|Class|Methods|
+|-|-|
+|Character|moveRight|
+||moveLeft|
+||jump|
+||update|
+||draw|
 
-|Class|Methods|Relations|
-|-|-|-|
-|Input|keyDown||
-||keyUp||
-||Click||
+|Class|Methods|
+|-|-|
+|Input|keyDown|
+||keyUp|
+||Click|
 
 |Class|Methods|Constructor|
 |-|-|-|
@@ -23,7 +23,7 @@ Domain Model here
 |||Running|
 --------------------
 
-|Module|Methods|Relations|
-|-|-|-|
-|Collision Detection|||
+|Module|Methods|
+|-|-|
+|Collision Detection||
 
