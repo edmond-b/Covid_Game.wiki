@@ -5,8 +5,24 @@ Domain Model here
 |Character|moveRight||
 ||moveLeft||
 ||jump||
-||lose||
+||update||
+||draw||
 
 |Class|Methods|Relations|
 |-|-|-|
-|Obstacles|collide||
+|Input|keyDown||
+||keyUp||
+||Click||
+
+|Class|Methods|Constructor|
+|-|-|-|
+|Game|start||
+||draw||
+||update||
+|||Pause|
+--------------------
+
+|Module|Methods|Relations|
+|-|-|-|
+|Collision Detection|||
+
