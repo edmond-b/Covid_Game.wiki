@@ -6,10 +6,6 @@
 
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_obstacle.png)
 
-## If you dont you'll collide..
-
-![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_collision.png)
-
 ## To avoid obstacle you need to jump over them and..
 
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_jump.png)
@@ -17,6 +13,10 @@
 ## .. land safely on the other side.
 
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_safe_landing.png)
+
+## If you dont you'll collide..
+
+![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_collision.png)
 
 ## Finish
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_finish.png)
