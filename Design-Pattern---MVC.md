@@ -1,0 +1,1 @@
+![](https://github.com/edmond-b/Covid_Game/blob/master/resources/mvc_concept.png)
