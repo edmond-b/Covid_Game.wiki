@@ -6,7 +6,7 @@
 
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_obstacle.png)
 
-## To avoid obstacle you need to jump over them and..
+## To avoid obstacles you need to jump over them and..
 
 ![](https://github.com/edmond-b/Covid_Game/blob/master/mockup/MVP_jump.png)
 
