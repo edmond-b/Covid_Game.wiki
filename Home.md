@@ -1,4 +1,4 @@
-Welcome to the Covid_Game wiki!
+Welcome to the Covid Game Wiki
 
 [Google Doc](https://docs.google.com/document/d/1gKh_9mAUDUVjG0DWMpdhSqOHnmSzjk8l5EvlEN3ySDc/edit)
 
