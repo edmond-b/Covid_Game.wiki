@@ -19,3 +19,5 @@ Welcome to the Covid Game Wiki
 [Resources](https://github.com/edmond-b/Covid_Game/wiki/Resources)
 
 [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
+
+[Scoring Draft](https://github.com/edmond-b/Covid_Game/wiki/Scoring-Draft)
