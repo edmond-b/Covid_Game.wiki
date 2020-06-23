@@ -16,6 +16,8 @@ Welcome to the Covid Game Wiki
 
 [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22)
 
+[Technical Framework](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
+
 [Resources](https://github.com/edmond-b/Covid_Game/wiki/Resources)
 
 [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
