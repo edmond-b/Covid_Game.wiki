@@ -1,0 +1,9 @@
+- Merge the branches 
+- MVP:
+  - Person to jump onto platforms 
+  - Collision Detection 
+  - A square enemy 
+- Feature 
+  - Moving characters in the background 
+  - Character camera follow 
+  - 
