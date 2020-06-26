@@ -14,4 +14,7 @@ What we have to do:
 * Background Movement
 * Sound effects
 
+Ideas:
+* Mask is a power up
+
 Well deserved weekend!
