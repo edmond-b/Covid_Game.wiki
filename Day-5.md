@@ -12,5 +12,6 @@ What we have to do:
 * Score 
 * Health
 * Background Movement
+* Sound effects
 
 Well deserved weekend!
