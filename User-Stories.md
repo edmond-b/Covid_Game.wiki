@@ -50,3 +50,28 @@ As a player
 So I know I've lost all points
 I should be placed in quarantine when I'm out of points
 ```
+
+Enemy User Stories:
+```
+As a player
+So I can have more fun  
+I want to see a static 'enemy' on the screen 
+```
+
+```
+As a player
+To make the game more realistic,
+I want to be able to hit into the enemy 
+```
+
+```
+As a player
+To make the game more interesting,
+I want to see more enemies on the screen
+```
+
+```
+As a player
+To make the game more interesting,
+I want the enemies to be able to move from one side of the canvas to the other
+```
