@@ -21,5 +21,5 @@ The platform has ‘boundaries’ (marked in red dashes) on each of its 4 sides,
 
 * If hero.top touches platform.bottom it's jumping speed goes into a positive value so it will increase hero.position.y - i.e fall!
 
-* If hero.bottom touches platform.top AND is in between platform.left and platform.right then position hero.bottom on platform.top
+* If hero.bottom touches platform.top AND is in between platform.left and platform.right then position hero.bottom on platform.top and stop it from falling
  
