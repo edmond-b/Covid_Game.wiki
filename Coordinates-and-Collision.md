@@ -10,7 +10,7 @@
 
 The X and Y coordinates start at the top left of the canvas.
 
-X increases when moved right, and decreases when moved left
+X increases when moved right, and decreases when moved left\
 Y increases when moved down, and decreases when moved up
 
 Hero and Platform have attributes matching their 4 sides: top, bottom, left, right
