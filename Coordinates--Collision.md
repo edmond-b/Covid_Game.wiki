@@ -1,10 +1,10 @@
 ## Hero
 
-![](https://ibb.co/GPNfH76)
+![](https://i.ibb.co/KyScK6P/hero-coordinates.png)
 
 ## Platform
 
-![](https://ibb.co/sFXgBmT)
+![](https://i.ibb.co/SKZ6Lsk/platform-coordinates.png)
 
 ## Coordinates + Collision
 
