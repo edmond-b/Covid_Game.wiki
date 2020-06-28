@@ -18,7 +18,9 @@ Hero and Platform have attributes matching their 4 sides: top, bottom, left, rig
 The platform has ‘boundaries’ (marked in red dashes) on each of its 4 sides, if the hero goes in-between them a method gets called depending on the side touched.
 
 Example:\
-If hero.right goes in between the 'boundary' of platform.left then hero.position.x cannot increase, vice versa with hero.left and platform.right.\
-If hero.top touches platform.bottom it's jumping speed goes into a positive value so it will increase hero.position.y - i.e fall!\
+If hero.right goes in between the 'boundary' of platform.left then hero.position.x cannot increase, vice versa with hero.left and platform.right.
+
+If hero.top touches platform.bottom it's jumping speed goes into a positive value so it will increase hero.position.y - i.e fall!
+
 If hero.bottom touches platform.top AND is in between platform.left and platform.right then position hero.bottom on platform.top
  
