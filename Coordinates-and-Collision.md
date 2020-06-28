@@ -2,13 +2,13 @@
 
 ![](https://i.ibb.co/KyScK6P/hero-coordinates.png)
 
-Width: 64 pixels
+Width: 64 pixels\
 Height: 72 pixels
 
-Top: position.y = 0
+Top: position.y = 0\
 Bottom: position.y + Height
 
-Left: position.x = 0
+Left: position.x = 0\
 Right: position.x + Width
 
 ## Platform
