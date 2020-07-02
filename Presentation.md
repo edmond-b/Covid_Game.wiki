@@ -1,9 +1,11 @@
 Talking points:
 ***
 
-[Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
+[Live Game](https://laughing-brattain-9a3cce.netlify.app/)
 
 [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
+
+[Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
 
 **Approximately a minute and a half each.**
 
@@ -25,7 +27,7 @@ Talking points:
 
    > Links: Video Link Here!
    
-   > Live Game [Here:](https://laughing-brattain-9a3cce.netlify.app/)
+   > Live Game [Here](https://laughing-brattain-9a3cce.netlify.app/)
 
 **3. Animation -** Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
