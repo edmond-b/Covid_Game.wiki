@@ -20,6 +20,7 @@ Talking points:
 **2. Recorded Demo -** Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
    > Links: Video Link Here!
+   
    > Live Game [Here:](https://laughing-brattain-9a3cce.netlify.app/)
 
 **3. Animation -** Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
@@ -29,11 +30,13 @@ Talking points:
 **4. Sound -** Here will be similar to animation but for sound (How are sounds triggered).     
 
    > Links: N/A
+
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
 
 **5. Testing -** Challenges of testing a game (Integration tests we're very difficult/not possible, why Phaser can't be tested).  
 
    > Links: N/A
+
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
 
 **6. Learning Journey -** Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
