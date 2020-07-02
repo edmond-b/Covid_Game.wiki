@@ -10,29 +10,29 @@ Talking points:
 
 **Mention specific situations that occurred** ()  
 
-1. Intro - What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
+**1. Intro -** What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
 
-   a) Tech Stack - What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why (Planning and modelling we did).  
+   **a) Tech Stack -** What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why (Planning and modelling we did).  
 
 Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 
-2. Recorded Demo - Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
+**2. Recorded Demo -** Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
 Links: Video Link Here!
 Live Game [Here:](https://laughing-brattain-9a3cce.netlify.app/)
 
-3. Animation - Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
+**3. Animation -** Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
 Links: [Animation](https://github.com/edmond-b/Covid_Game/wiki/Coordinates-and-Collision)
 
-4. Sound - Here will be similar to animation but for sound (How are sounds triggered).     
+**4. Sound -** Here will be similar to animation but for sound (How are sounds triggered).     
 
 Links:
 
-5. Testing - Challenges of testing a game (Integration tests we're very difficult/not possible, why Phaser can't be tested).  
+**5. Testing -** Challenges of testing a game (Integration tests we're very difficult/not possible, why Phaser can't be tested).  
 
 Links:
 
-6. Learning Journey - Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
+**6. Learning Journey -** Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
 
 Links:
