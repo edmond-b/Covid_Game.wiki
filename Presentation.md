@@ -18,7 +18,7 @@ Talking points:
 
    **a) Tech Stack -** What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why. ().  
 
-   > Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
+   > Links: [GitHub Page](https://github.com/edmond-b/Covid_Game)
 
    > [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
 
