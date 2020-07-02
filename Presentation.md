@@ -4,7 +4,7 @@
 
 [Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
 
-**Approximately a minute and a half each.**
+**Approximately a minute each.**
 
 **Don't get too technical, keep it plain English.**
 
