@@ -1,6 +1,6 @@
 [Live Game](https://laughing-brattain-9a3cce.netlify.app/)
 
-[GitHub Pgae](https://github.com/edmond-b/Covid_Game)
+[GitHub Page](https://github.com/edmond-b/Covid_Game)
 
 [Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
 
