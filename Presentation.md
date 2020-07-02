@@ -19,7 +19,7 @@ Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 2. Recorded Demo - Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
 Links: Video Link Here!
-
+Live Game [Here:](https://laughing-brattain-9a3cce.netlify.app/)
 
 3. Animation - Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
