@@ -1,6 +1,3 @@
-Talking points:
-***
-
 [Live Game](https://laughing-brattain-9a3cce.netlify.app/)
 
 [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
@@ -12,6 +9,9 @@ Talking points:
 **Don't get too technical, keep it plain English.**
 
 **Mention specific situations that occurred** ()  
+
+Talking points:
+***
 
 **1. Intro -** What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
 
