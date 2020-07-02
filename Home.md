@@ -20,6 +20,8 @@ Welcome to the Covid Game Wiki
 
 [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
 
+[Coordinates and Collision](https://github.com/edmond-b/Covid_Game/wiki/Coordinates-and-Collision)
+
 [Scoring Draft](https://github.com/edmond-b/Covid_Game/wiki/Scoring-Draft)
 
 [Presentation](https://github.com/edmond-b/Covid_Game/wiki/Presentation)
