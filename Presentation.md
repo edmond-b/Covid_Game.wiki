@@ -17,7 +17,9 @@ Talking points:
 
    > Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 
-   > Planning: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC), [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
+   > [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
+
+   > Planning: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
 
 **2. Recorded Demo -** Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
