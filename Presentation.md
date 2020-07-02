@@ -45,6 +45,6 @@ Talking points:
 
 **6. Learning Journey -** Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
 
-   > Links:
+   > Links: [Retros](https://github.com/edmond-b/Covid_Game/wiki/Retro-Home)
 
 _**La End**_
