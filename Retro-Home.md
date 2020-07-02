@@ -12,6 +12,6 @@ Retros
 
 [Day 5](https://github.com/edmond-b/Covid_Game/wiki/Day-5)
 
-[Day 6]()
-
 [Day 7](https://github.com/edmond-b/Covid_Game/wiki/Day-7)
+
+[Week 2 To Do](https://github.com/edmond-b/Covid_Game/wiki/Week-2-To-Do-List)
