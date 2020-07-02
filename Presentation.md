@@ -6,7 +6,7 @@ Talking points:
 
 **Don't get too technical, keep it plain English.**
 
-**Mention specific situations that occurred () **  
+**Mention specific situations that occurred** ()  
 
 1. Intro - What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
 
