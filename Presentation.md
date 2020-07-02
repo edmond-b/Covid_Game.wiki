@@ -16,13 +16,15 @@ Talking points:
 
 **1. Intro -** What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
 
-   **a) Tech Stack -** What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why (Planning and modelling we did).  
+   **a) Tech Stack -** What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why. ().  
 
    > Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 
    > [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
 
-   > Planning: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
+**1. Planning -** Planning and modelling we did (Agile work flow, Trello). 
+
+   > Links: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
 
 **2. Recorded Demo -** Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
@@ -46,7 +48,7 @@ Talking points:
 
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
 
-**6. Learning Journey -** Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
+**6. Learning Journey -** Bit of a summary (How we worked as a team. Stand ups, Retros).  
 
    > Links: [Retros](https://github.com/edmond-b/Covid_Game/wiki/Retro-Home)
 
