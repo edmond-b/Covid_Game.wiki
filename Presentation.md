@@ -6,7 +6,7 @@ Mention specific situations that occurred ()
 
 1. Intro - What is the project (Maybe mention how it started as an informative game for kids and how it shifted towards satire). 
 
-1. a) Tech Stack - What we used to make this project (Node, React, Vanilla JavaScript, Jest) and why (Talk about Phaser and why it was dropped).  
+1. Tech Stack - What we used to make this project (Node, React, Vanilla JavaScript, Jest) and why (Talk about Phaser and why it was dropped).  
 
 2. Recorded Demo - Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
