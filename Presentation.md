@@ -2,6 +2,7 @@ Talking points:
 ***
 
 [Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
+
 [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 
 **Approximately a minute and a half each.**
