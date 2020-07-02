@@ -23,7 +23,7 @@ Links: Video Link Here!
 
 3. Animation - Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
-Links:
+Links: [Animation](https://github.com/edmond-b/Covid_Game/wiki/Coordinates-and-Collision)
 
 4. Sound - Here will be similar to animation but for sound (How are sounds triggered).     
 
