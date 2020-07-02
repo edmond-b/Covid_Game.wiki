@@ -40,7 +40,7 @@ Talking points:
 
    > Links: N/A
 
-"Building on the light hearted nature of the game we took a traditional approach to the in game music and attempted to bring our character to life through the use of topical soundbites for the sound effects themselves..
+"Building on the light hearted nature of the game we took a traditional approach to the in game music and brought our character to life through the use of topical soundbites for the sound effects themselves..
 Game audio is handled, nativley, by Javascript and the HTMLAudioElement API. Using this standards based approach enabled us to TDD our SFX class in its entirety, keep our code base dry and also trigger and manipulate the game audio elements, without having to leave the game loop, in relation to out collision detection, socring and input methods... "
 
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
