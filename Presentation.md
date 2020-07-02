@@ -1,6 +1,8 @@
 Talking points:
 ***
 
+[Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
+[GitHub Pgae](https://github.com/edmond-b/Covid_Game)
 
 **Approximately a minute and a half each.**
 
@@ -12,12 +14,25 @@ Talking points:
 
    a) Tech Stack - What we used to make this project (Node, React, Vanilla JavaScript, Jest, Travis, Netlify) and why (Planning and modelling we did).  
 
+Links: [GitHub Pgae](https://github.com/edmond-b/Covid_Game)
+
 2. Recorded Demo - Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
+
+Links: Video Link Here!
+
 
 3. Animation - Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
+Links:
+
 4. Sound - Here will be similar to animation but for sound (How are sounds triggered).     
+
+Links:
 
 5. Testing - Challenges of testing a game (Integration tests we're very difficult/not possible, why Phaser can't be tested).  
 
+Links:
+
 6. Learning Journey - Bit of a summary (How we worked as a team. Agile, Stand ups, Retros).  
+
+Links:
