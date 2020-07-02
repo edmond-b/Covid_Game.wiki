@@ -4,7 +4,7 @@
 
 [Wiki Home](https://github.com/edmond-b/Covid_Game/wiki)
 
-**Approximately a minute each.**
+**Approximately a minute and a half each.**
 
 **Don't get too technical, keep it plain English.**
 
@@ -39,6 +39,9 @@ Talking points:
 **4. Sound -** Here will be similar to animation but for sound (How are sounds triggered).     
 
    > Links: N/A
+
+"Building on the light hearted nature of the game we took a traditional approach to the in game music and attempted to bring our character to life through the use of topical soundbites for the sound effects themselves..
+Game audio is handled, nativley, by Javascript and the HTMLAudioElement API. Using this standards based approach helped to keep out code base dry and also trigger and manipulate the game audio elements, without having to leave the game loop, in relation to out collision detection, socring and input methods. "
 
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
 
