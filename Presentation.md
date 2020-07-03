@@ -98,8 +98,8 @@ Game audio is handled, nativley, by Javascript and the HTMLAudioElement API. Usi
 
    > Links: [Retros](https://github.com/edmond-b/Covid_Game/wiki/Retro-Home)
 
-**7. What went well
-
+**7. What went well**
+```
 Thanks Colin, I’ll end our presentation on a positive note by talking about what we feel went well. And firstly we feel our biggest accomplishment was coding the complex game logic like animation and collision detection ourselves from scratch. It was definitely a steep learning curve to begin with but we got there and we’re really proud of what we accomplished. 
 
 And secondly, we learnt not to be precious about code - you can always delete it and start again and that’s absolutely fine! 
@@ -110,6 +110,6 @@ Finally, good morale. We came across quite a few challenges but we kept each oth
 
 
 Thank you for listening and you can use the link on screen to play for yourself. 
-
+```
 
 _**La End**_
