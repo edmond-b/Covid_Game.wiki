@@ -31,13 +31,15 @@ a satire piece.
 
 The game could be described as a Super Mario clone, but better.
 
-For the project we used Javascript, Node and React. 
-Netlify for deployment and travis for CI testing.
-There will be a link at the end of the presentation so you can have a go.
-We will also link the GitHub page so you can have a look through our project files and see
-things for yourslef.
+For the project we used Javascript, Node and React for our tech stack. Jest for testing. 
+Netlify for deployment and travis CI for continous intergration.
+You can have a go at the game yourself by following the link at the botom of the page. 
+Everything we will be talking about in this presentation has been documented in our
+wonderfully organized project wiki, which can be found on the about us page on the site.
 
-Lizzie will now talk to you about how we planned for the project. 
+Lizzie will now talk to you about how we did the planning and managing for the project.  
+
+ 
 ```
 
 **1. Planning -** Planning and modelling we did (Agile work flow, Trello). 
