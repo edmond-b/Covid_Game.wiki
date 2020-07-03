@@ -41,6 +41,7 @@ Lizzie will now talk to you about how we did the planning and managing for the p
 
 
 ```
+* Planning 
 Prior to this project, none of us had any experience of coding a game. Therefore, we felt that using an agile working environment was vital to ensure we structured our time well. This meant that the team kept to a routine of morning stand-ups to discuss our daily objectives, pair programming throughout the day, and 5pm retros where we would share knowledge and reflect on our work. 
 
 Trello was a highly useful tool that enabled us to break down the project into manageable segments. As our code-streams would often interlink, this facilitated a far more organised way of separating the workload and helped monitor our productivity, along with other metrics.
