@@ -73,6 +73,39 @@ I’ll now pass you over to Jo who will present a small demo.
    
    > Live Game [Here](https://laughing-brattain-9a3cce.netlify.app/)
 
+
+
+JO Script: 
+```
+Home page 
+This our website for Run Boris, Run
+
+We have a home page where you can see the inspiration for the game and give the player a taste of the retro, pixel game
+	
+Rules page explaining the keys and rules 
+	This is a simple clone of super mario with a social distancing twist 
+
+Small about us 
+
+Play 
+- Movement left and right and jump 
+- When jumping soundbite of Boris 
+- Can mute and unmute 
+- Pause and unpause 
+- Randomly spawning sprite 
+- Randomly spawning platforms and pit falls 
+
+- When the character is hit by a passerby the infection rating increase and a Boris soundbite is played
+
+- with logic to ensure you cab always cross a pit via floating platforms 
+- Notice the the passerby have increased in speed and multiple - this indicates a new level 
+- Detection Collision for the platform 
+- Collision for pit falls - when you fall in you are quarantined and game is over 
+
+- Now lets look at the other way to lose the game 
+- if your infection rate reaches 1, as per gov guidelines you are now quarantined 
+```
+
 **3. Animation -** Here we can quickly talk about how sprites work and the challenges of getting them to work (Getting frames to loop). 
 
    > Links: [Animation](https://github.com/edmond-b/Covid_Game/wiki/Coordinates-and-Collision)
