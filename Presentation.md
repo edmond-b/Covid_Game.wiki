@@ -22,6 +22,23 @@ Talking points:
 
    > [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
 
+
+Hello. We are The Great Supine Protoplasmic Invertebrate Jellies.
+For our final project we decided to do a game related to the current covid situation. Initialy 
+the plan was to do an informative game for children to learn the guidlines around covid. 
+However we couldn't help ourselves, and as the days went on it started leaning more towards 
+a satire piece.
+
+The game could be described as a Super Mario clone, but better.
+
+For the project we used Javascript, Node and React. 
+Netlify for deployment and travis for CI testing.
+There will be a link at the end of the presentation so you can have a go.
+We will also link the GitHub page so you can have a look through our project files and see
+things for yourslef.
+
+Lizzie will now talk to you about how we planned for the project. 
+
 **1. Planning -** Planning and modelling we did (Agile work flow, Trello). 
 
    > Links: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
