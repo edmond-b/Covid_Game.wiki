@@ -44,6 +44,27 @@ Lizzie will now talk to you about how we planned for the project.
 
    > Links: [MVP](https://github.com/edmond-b/Covid_Game/wiki/MVP), [Trello](https://trello.com/b/xqCHwVRK/gaming-finalproject), [Mock Ups](https://github.com/edmond-b/Covid_Game/wiki/Mock-Up), [Domain Model](https://github.com/edmond-b/Covid_Game/wiki/%22Domain-Model%22), [MVC](https://github.com/edmond-b/Covid_Game/wiki/Design-Pattern---MVC)
 
+# MVC
+*  We used MVC for our design pattern. This is to separate the responsibilities of our game in a clear - organised way.  
+
+
+## View
+* Add objects to the stage that the player can see, this is handled by the index and game files  
+
+## Controller
+* Handles collision and key presses 
+* If the up key is pressed this tells the controller to tell Boris to jump
+* If the controller detects that Boris has collided with a platform, Boris will stop falling
+
+##  Model
+* All elements seen on screen are separated into their own models.
+* Each model has a list of attributes that determine their behaviour  
+* For example Boris has a speed attribute to determine how fast he moves 
+* Platforms have size and position attributes to determine how they are placed on the screen
+* These attributes get changed depending on the controller action. (As mentioned previously!  So that’s our design pattern). 
+
+I’ll now pass you over to Jo who will present a small demo. 
+
 **2. Recorded Demo -** Some talk about the features of the game as the video plays in the background (Move, Jump, Die, Score, Infection Rate, Collisions).
 
    > Links: Video Link Here!
