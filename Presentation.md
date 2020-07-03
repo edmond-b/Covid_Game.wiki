@@ -22,7 +22,7 @@ Talking points:
 
    > [Tech Stack](https://github.com/edmond-b/Covid_Game/wiki/Technical-framework:)
 
-
+```
 Hello. We are The Great Supine Protoplasmic Invertebrate Jellies.
 For our final project we decided to do a game related to the current covid situation. Initialy 
 the plan was to do an informative game for children to learn the guidlines around covid. 
@@ -38,6 +38,7 @@ We will also link the GitHub page so you can have a look through our project fil
 things for yourslef.
 
 Lizzie will now talk to you about how we planned for the project. 
+```
 
 **1. Planning -** Planning and modelling we did (Agile work flow, Trello). 
 
