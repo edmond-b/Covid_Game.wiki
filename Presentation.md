@@ -115,8 +115,22 @@ Play
    > Links: N/A
 
 ```
-"Building on the light hearted nature of the game we took a traditional approach to the in game music and brought our character to life through the use of topical soundbites for the sound effects themselves..
-Game audio is handled, nativley, by Javascript and the HTMLAudioElement API. Using this standards based approach enabled us to build on our learning + TDD our SFX class in its entirety, keep our code base dry and also trigger,  mute, pause, manipulate,... the game audio elements, without having to leave the game loop, in relation to our collision detection, scoring and input methods... "
+"We initially started the project looking to use JavaScript in conjunction with the Phaser game frame work…. We felt that this would enable us to deliver a high-quality game very quickly. One of the requirements for the project though …and a cornerstone of the curriculum here at Makers.... was that we needed to be able to Test Drive the Development of our code or rather write tests that would justify every line of code we wrote before actually writing a line of code… 
+
+By the end of day 1 it had become quite apparent that TDD wasn’t really done for games at all, and by the end of day 2…. despite Phasers clear strengths….. the lack of documentation around the frame work (in particular testing), meant that it was very unlikely we’d be able to write satisfactory tests and produce a game at the same time…. (or indeed at all) 
+
+For this reason, we had to stop working with Phaser and start writing our game again... this time using 1st principle and JavaScript alone… 
+
+The reality is that it wasn’t actually possible for us to write the game, implement our own collision detection + physics…. and TDD everything before doing so…. but… the wealth of standards based api’s and documentation available for JavaScript and HTML5 enabled us to start breaking the problem down into clearly definable chunks.
+
+One area that gave us some concern was audio…
+
+These concerns were short-lived though... and once we got going, we found it very straight forward to utilise the HTMLAudioElement API already built into HTML5.  This enabled us to build on the light hearted nature of the game, take a traditional approach to the in-game music and bring our character to life through the use of topical soundbites as you’ve already heard!
+
+Using this standards-based approach enabled us to build on our learning + TDD our SFX class in its entirety… keep our code base dry whilst triggering, muting, pausing and manipulating.... the in-game audio elements… whilst remaining faithful to the MVC model already describe by Gareth..."
+
+So… our project had a number of challenges... but once we started to overcome these, we started to pick up pace and build on our achievements..a subject that Hibo is able to talk more about now...! 
+
 ```
 
    > Here's a Game [Link](https://github.com/edmond-b/Covid_Game)
